@@ -1,0 +1,65 @@
+body
+{
+  margin: 1rem;
+  font-family: sans-serif;
+  line-height: 1.5;
+  background-color: #8be279;
+  /* background-image: url("ithaci.jpg"); */
+  background-size: 600px;
+  background-repeat: no-repeat;
+  background-position: up;
+  padding: 30px;
+}
+.orbitron-,h1,h2,h3,p,li {
+  font-family: "orbitron", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  color:#94ff96;
+  font-size: 14pt;
+}
+h1{font-size: 36pt}
+.m-plus-u-,h1 {
+  font-family: "M PLUS U", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+}
+.sharinggan,
+.rinegan {
+  background-color: #0400ff;
+  padding: 50px;
+   margin: 30px;
+  border-radius: 20px; 
+}
+.rinegan {
+  background-color: #0a5cff;
+  /* padding: 50px;
+  margin: 30px;
+  border-radius: 20px; */
+}
+.uchiha {
+  pad: 60px;
+}
+nav ol li {
+  list-style-type: none;
+  display: inline;
+  padding: 10px;
+}
+nav{
+  background-color: green;
+  padding:5px;
+  border-radius: 20px;
+  border-style: solid;
+  border-color: red;
+  border-width: 20px;
+}
+nav ol li a {
+  text-decoration: none;
+  color: #d6d600;
+}
+body.doabelajar{
+  background-color: #8afdf;
+}
+body.doakeluarrumah{
+  background-color: #f38c8c;
+}
